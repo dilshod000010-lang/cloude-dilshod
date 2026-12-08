@@ -1,0 +1,72 @@
+{
+  "languages": [
+    "rus",
+    "tgk",
+    "uzb",
+    "fas",
+    "prs",
+    "prd"
+  ],
+  "unknown_language_keep_countries": [
+    "tj",
+    "uz",
+    "af",
+    "ir",
+    "ru"
+  ],
+  "countries": [
+    {
+      "code": "tj",
+      "name": "Тоҷикистон"
+    },
+    {
+      "code": "uz",
+      "name": "Ӯзбекистон"
+    },
+    {
+      "code": "af",
+      "name": "Афғонистон"
+    },
+    {
+      "code": "ir",
+      "name": "Эрон"
+    },
+    {
+      "code": "kz",
+      "name": "Қазоқистон"
+    },
+    {
+      "code": "kg",
+      "name": "Қирғизистон"
+    },
+    {
+      "code": "tr",
+      "name": "Туркия"
+    },
+    {
+      "code": "ru",
+      "name": "Россия",
+      "split_by_category": true
+    }
+  ],
+  "world_groups": [
+    {
+      "name": "Варзиши ҷаҳонӣ",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "name": "Кӯдаконаи ҷаҳонӣ",
+      "categories": [
+        "kids"
+      ]
+    }
+  ],
+  "skip_geo_blocked": true,
+  "skip_not_24_7": false,
+  "check_streams": true,
+  "check_timeout_sec": 10,
+  "check_threads": 40,
+  "epg_url": ""
+}
