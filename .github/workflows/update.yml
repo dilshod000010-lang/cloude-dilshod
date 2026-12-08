@@ -30,7 +30,7 @@ jobs:
       - run: python3 build.py -o public/playlist.m3u
       - run: cp public/playlist.m3u public/index.m3u
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: public
       - id: deploy
