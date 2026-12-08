@@ -17,7 +17,8 @@
   "countries": [
     {
       "code": "tj",
-      "name": "Тоҷикистон"
+      "name": "Тоҷикистон",
+      "check": false
     },
     {
       "code": "uz",

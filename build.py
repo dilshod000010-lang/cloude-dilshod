@@ -158,6 +158,9 @@ def build(cfg, do_check):
         print(f"Санҷиши {len(items)} стрим...", file=sys.stderr)
         with ThreadPoolExecutor(cfg.get("check_threads", 40)) as ex:
             ok = list(ex.map(lambda it: check([None, None, it[2], it[3]], cfg.get("check_timeout_sec", 10)), items))
+        # кишварҳое, ки санҷида намешаванд (серверҳояшон шояд хориҷиёнро нагузоранд)
+        skip = {i for i, c in enumerate(cfg["countries"]) if c.get("check") is False}
+        ok = [good or it[0] in skip for it, good in zip(items, ok)]
         alive = sum(ok)
         print(f"Корӣ: {alive} аз {len(items)}", file=sys.stderr)
         if alive < len(items) * 0.2:
